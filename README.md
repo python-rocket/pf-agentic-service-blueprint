@@ -8,6 +8,18 @@ This is the agentic core of **Coachwise**, a platform I built for health coaches
 
 What is the same as production: the runner, the task registry, the three task shapes, redaction, usage limits, the suggestion gate, approval by interrupt, and offline tests with scripted models. What is simplified: data comes from a JSON fixture with made-up people, operations change that fixture instead of calling the main API, redaction uses known names and patterns without the NER layer, and there is no HTTP server or Postgres checkpointer.
 
+## Does it run on its own?
+
+Yes, for showing how it works. It is fully standalone: no database, no main API, no production data. A JSON fixture with made-up people stands in for the database, and operations change that fixture in memory.
+
+| Level | What runs | What you need |
+| --- | --- | --- |
+| Tests | All three task shapes end to end, plus every guardrail, with scripted models | Python 3.11+ and `pip install -r requirements.txt`. No keys, no network. |
+| Live chat | `examples/assistant_chat.py`: talk to the coach assistant and approve its changes | An OpenAI API key in `OPENAI_API_KEY`. |
+| Eval | `evals/run.py`: the scope-gate eval against a real model | An OpenAI API key. |
+
+What it is not: a deployable service. There is no HTTP server, no persistent checkpointer, and nothing is stored between runs. See "What production adds" below.
+
 ## The idea in one picture
 
 ```mermaid
