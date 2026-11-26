@@ -1,0 +1,5 @@
+langgraph>=1.2,<2
+langchain-core>=1.6,<2
+langchain-openai>=1.7,<2
+pydantic>=2.10,<3
+pytest>=8

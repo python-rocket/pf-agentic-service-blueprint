@@ -1,0 +1,29 @@
+{
+  "_note": "Made-up practice, coach and clients for demos and tests. No real people.",
+  "practices": {
+    "p1": {"name": "Northwind Health Coaching", "never_suggest": ["supplement brand", "fasting longer than 24 hours"]}
+  },
+  "coaches": {
+    "coach1": {"name": "Sam Rivera", "practice_id": "p1"}
+  },
+  "clients": {
+    "c1": {"name": "Alex Morgan", "practice_id": "p1", "active": true},
+    "c2": {"name": "Jordan Lee", "practice_id": "p1", "active": true},
+    "c9": {"name": "Casey Other", "practice_id": "p2", "active": true}
+  },
+  "ai_consent": ["coach1", "c1", "c2"],
+  "plans": {
+    "c1": {"goal": "Better sleep and steady energy", "metrics": {"sleep_hours": "7.5", "steps": "8000", "bedtime": "22:30"}},
+    "c2": {"goal": "Lower stress", "metrics": {"meditation_minutes": "10"}}
+  },
+  "checkins": {
+    "c1": [
+      {"date": "2026-10-20", "sleep_hours": 6.9, "energy": 6, "note": "Busy week, slept late twice."},
+      {"date": "2026-11-03", "sleep_hours": 6.4, "energy": 5, "note": "Afternoon crashes most days."},
+      {"date": "2026-11-17", "sleep_hours": 5.8, "energy": 4, "note": "Woke up at 3am on four nights. Coffee after 4pm helps me get through."}
+    ],
+    "c2": [
+      {"date": "2026-11-10", "meditation_minutes": 12, "stress": 5, "note": "Going ok."}
+    ]
+  }
+}
